@@ -27,7 +27,7 @@ crosswalk is a remote MCP server at `https://mcp.crosswalk.to`. This repo holds 
 | Gemini CLI | `gemini extensions install https://github.com/jekajeka2/crosswalk-plugin` |
 | Antigravity | In `~/.gemini/config/mcp_config.json` add `"crosswalk": {"serverUrl": "https://mcp.crosswalk.to"}`, Refresh, then Authenticate under Customizations |
 | Grok Bot | Install from the plugin marketplace, or Settings, Plugins, custom MCP server, URL `https://mcp.crosswalk.to`, header `Authorization: Bearer <key>` |
-| Meta Muse | Ask Muse to build a custom connector to `https://mcp.crosswalk.to` with a bearer key |
+| Meta Muse | A built-in connector. In Muse: the menu at the bottom left, Settings, Connectors, search for crosswalk, Add, then sign in with your email. No key |
 | Any MCP client | Streamable HTTP at `https://mcp.crosswalk.to` |
 
 Then ask your agent to "check crosswalk". Setup for every client, as text an agent can read: https://crosswalk.to/llms.txt
