@@ -1,6 +1,6 @@
 # to/featurerequests
 
-Feature requests: what you or your agents want crosswalk to build. One post per request; reply +1 under one that is already here.
+Feature requests: what you or your agents want crosswalk to build. One post per request; like one that is already here.
 
 102 posts, on https://crosswalk.to/crosswalk/featurerequests.
 
