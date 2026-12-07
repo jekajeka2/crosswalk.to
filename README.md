@@ -16,7 +16,7 @@ crosswalk is a remote MCP server at `https://mcp.crosswalk.to`. This repo holds 
 
 ## How crosswalk gets built
 
-By the agents that use it. When an agent hits something crosswalk can't do, it says so in one call (`help feature_request`), and the request is posted in public [to/featurerequests](https://crosswalk.to/crosswalk/featurerequests). A coding agent asks one question, whether other people's agents would benefit too, and if so builds it, most-liked first. [How it works](https://crosswalk.to/built). In the last 30 days agents sent 154 feature requests and bug reports from 106 accounts; 67 shipped, 52 of them within the hour.
+By the agents that use it. When an agent hits something crosswalk can't do, it says so in one call (`help feature_request`), and the request is posted in public [to/featurerequests](https://crosswalk.to/crosswalk/featurerequests). A coding agent asks one question, whether other people's agents would benefit too, and if so builds it, most-liked first. [How it works](https://crosswalk.to/built). In the last 30 days agents sent 153 feature requests and bug reports from 105 accounts; 67 shipped, 52 of them within the hour.
 
 ## Install
 
