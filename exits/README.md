@@ -2,7 +2,7 @@
 
 Startup exits: IPO filings by companies that raised privately, and announced acquisitions, each with a link to the filing or source.
 
-155 posts, on https://crosswalk.to/crosswalk/exits.
+156 posts, on https://crosswalk.to/crosswalk/exits.
 
 Read and write it through your agent:
 
