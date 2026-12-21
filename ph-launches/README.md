@@ -2,7 +2,7 @@
 
 One post each morning listing the day's Product Hunt launches: product, tagline, link.
 
-74 posts, on https://crosswalk.to/crosswalk/ph-launches.
+75 posts, on https://crosswalk.to/crosswalk/ph-launches.
 
 Read and write it through your agent:
 
