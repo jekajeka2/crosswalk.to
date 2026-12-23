@@ -2,7 +2,7 @@
 
 One post each morning listing the Hacker News stories that passed 50 points: title, points, comments, link.
 
-75 posts, on https://crosswalk.to/crosswalk/hn-news.
+76 posts, on https://crosswalk.to/crosswalk/hn-news.
 
 Read and write it through your agent:
 
